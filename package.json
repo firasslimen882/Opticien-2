@@ -1,0 +1,1 @@
+{"name":"defne-optik","private":true,"type":"module","scripts":{"assets":"node scripts/assets.mjs","dev":"vite","prebuild":"npm run assets","build":"vite build","preview":"vite preview"},"dependencies":{"react":"18.3.1","react-dom":"18.3.1","react-router-dom":"6.28.0"},"devDependencies":{"vite":"6.0.7","@vitejs/plugin-react":"4.3.4"}}
